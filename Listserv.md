@@ -1,1 +1,1 @@
-* Listserv info and instructions: [https://listserv.fnal.gov/users.asp#subscribe%20to%20list]
+* Listserv info and instructions: [link](https://listserv.fnal.gov/users.asp#subscribe%20to%20list)
